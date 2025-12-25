@@ -1,0 +1,16 @@
+* {
+  background-color: #111;
+  color: #fff;
+}
+
+button {
+  background-color: salmon;
+  padding: 10px 20px;
+  font-size: 2rem;
+  border: 0;
+  border-radius: 5px;
+  color: #fff;
+}
+button:active {
+  scale: 0.9;
+}
